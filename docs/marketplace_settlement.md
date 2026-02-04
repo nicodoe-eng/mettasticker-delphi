@@ -1,7 +1,8 @@
 # Marketplace Settlement
 
-## Purpose
-Settlement represents cash received from marketplace platforms
+## Tujuan
+Settlement merepresentasikan penerimaan pembayaran dari marketplace untuk barang yang sudah diterima konsumen
+/represents cash received from marketplace platforms
 for multiple previously shipped sales invoices.
 
 ## Actors
